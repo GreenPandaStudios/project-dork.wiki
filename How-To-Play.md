@@ -1,13 +1,13 @@
 ## A List of Gameplay commands
-> * Take Item
-> * Move
-> * Drop
-> * End Turn
-> * Use Item
-> * Check Inventory
-> * Check Player Status
-> * Get Help Message
-> * Give Item
+> * [Take Item](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#take-item)
+> * [Move](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#move)
+> * [Drop](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#drop)
+> * [End Turn](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#end-turn)
+> * [Use Item](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#use-item)
+> * [Check Inventory](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#check-inventory)
+> * [Check Player Status](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#check-player-status)
+> * [Get Help Message](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#get-help-message)
+> * [Give Item](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#give-item)
 ### Take Item
 ### Drop Item
 ### End Turn
