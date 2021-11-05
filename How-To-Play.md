@@ -9,10 +9,14 @@
 > * [Get Help Message](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#get-help-message)
 > * [Give Item](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#give-item)
 ### Take Item
-> Use: `take <itemName>` 
+> Use: `take <itemName>`
+>
 > Purpose: Takes an item from the current room and places it in your inventory if possible.
+>
 > Example: `take sword`
+>
 > Alternatives: `collect`, `store`, `steal`, `grab`
+>
 ### Drop Item
 >
 ### End Turn
