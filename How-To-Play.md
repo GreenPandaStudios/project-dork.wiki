@@ -19,6 +19,15 @@
 >
 ### Drop Item
 >
+### Move
+> Use: `go <direction>`
+>
+> Purpose: Moves you the desired direction (North, South, East, West, Up or Down) if the way is not blocked.
+>
+> Example: `go north`, or `go n`
+>
+> Alternatives: `move`, `walk`, `run`, `travel`
+>
 ### End Turn
 >
 ### Use Item
