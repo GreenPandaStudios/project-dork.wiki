@@ -9,10 +9,18 @@
 > * [Get Help Message](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#get-help-message)
 > * [Give Item](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#give-item)
 ### Take Item
+> ####Use
+> 
 ### Drop Item
+>
 ### End Turn
+>
 ### Use Item
+>
 ### Check Inventory
+>
 ### Check Player Status
+>
 ### Get Help Message
+>
 ### Give Item
