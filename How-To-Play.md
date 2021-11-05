@@ -1,5 +1,5 @@
 # How To Play Quests
-# # A List of Gameplay commands
+## A List of Gameplay commands
 > * Take
 > * Move
 > * Drop
