@@ -9,8 +9,8 @@
 > `Start Quest` with a .quest file attachment causes the dork master to compile the attached quest. If there are any errors in your quest code, the error will be displayed. If the code is written correctly, the quest will begin with the current party members.
 > > More about .quest files in [Writing Your Own Quests](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests)
 
-## A List of Gameplay commands
-# Once a quest has begun, the following commands are used to interact with the world:
+# A List of Gameplay commands
+### Once a quest has begun, the following commands are used to interact with the world:
 > * [Inspect](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#inspect)
 > * [Take Item](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#take-item)
 > * [Move](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#move)
