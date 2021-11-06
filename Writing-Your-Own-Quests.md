@@ -8,4 +8,5 @@
 
 ## Turn Manager
 
-# Writing a Quest File
+# The Quester Language
+> Project Dork developers have created a programming language called "Quester Language". QL will feel very similar to users with experience in other programming languages, with minor syntactical differences and features. The true complexity of a Project Dork quest must come from the creativity of the writer, as QL only requires a few basic commands. The syntax is easy to learn, and once mastered, can be used to create infinitely many quests. 
