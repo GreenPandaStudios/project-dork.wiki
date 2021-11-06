@@ -11,7 +11,7 @@
 # The Quester Language
 > "Quester Language" (QL) will feel very similar to users with experience in other programming languages. There are minor syntactical differences and features. The true complexity of a Project Dork quest must come from the creativity of the writer, as QL only requires a few basic commands. The syntax is easy to learn, and once mastered, can be used to create infinitely many quests. Your imagination is the only limit.
 >
-> All QL commands may be classified into two categories: [Creators](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests/#creators) and [Modifiers](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests/_edit#modifiers).
+> All QL commands may be classified into two categories: [Creators](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests/#creators) and [Modifiers](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests/#modifiers).
 > # Creators
 > A Creator is a QL command that creates one of the key map elements: a room, item, or doorway. These elements must be created before being modified by modifiers. Attempting to modify an element that does not yet exist will result in a compilation error from the dork master.
 > > ## `create room <roomName>`
