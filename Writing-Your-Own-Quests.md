@@ -13,6 +13,14 @@
 >
 > All QL commands may be classified into two categories: Creators and Modifiers.
 > # Creators
-> > *
+> > * `create room <roomName>`
+> > * `create item <itemName>`
+> > * `create healthItem <itemName>`
+> > * `create key <keyName>`
+> > * `create doorway <doorwayName>`
+> > * 
 > # Modifiers
-> > *
+> > ## Room Modifiers
+> > ## Item Modifiers
+> > ## Health Item Modifiers
+> > ## Doorway Modifiers
