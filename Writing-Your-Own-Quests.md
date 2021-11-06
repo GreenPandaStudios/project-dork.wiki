@@ -1,7 +1,7 @@
 # Quest Structure
 > Before creating your own quest, it is paramount that you understand how quests are structured in Project Dork. You must understand Maps, their structure, and how these components communicate to create a quest.
 ## Maps
-> Maps are the most important concept to grasp before writing a quest in Project Dork. You may think of a Map as a container. Inside this container, we place boxes called [Rooms](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#rooms), and inside these boxes, we place [Items](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#items)that we can use to interact with. We then connect these rooms with gates that may be locked and unlocked with various items. These gates are known as [Doorways](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#doorways). Remember the three elements of a Project Dork quest: Rooms, Items, and Doorways.
+> Maps are the most important concept to grasp before writing a quest in Project Dork. You may think of a Map as a container. Inside this container, we place boxes called Rooms, and inside these boxes, we place Items that we can use to interact with. We then connect these rooms with gates that may be locked and unlocked with various items. These gates are known as Doorways. Remember the three elements of a Project Dork quest: [Rooms](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#rooms), [Items](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#items), and [Doorways](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#doorways).
 > ### Rooms
 > ### Items
 > ### Doorways
