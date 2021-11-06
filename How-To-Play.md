@@ -1,8 +1,8 @@
 ## Starting a Quest
 > When the dork master is added, they will immediately create the dork domain text channel. This is the only channel quests are allowed to be played in.
 # Joining/Leaving the Party
-> >To start a quest, players must first join the quest party. This is done by typing `join`. You should see an output displaying the current players
-> > > If you would like to leave after joining a quest. Before the quest is started, you may type `leave`.
+> To start a quest, players must first join the quest party. This is done by typing `join`. You should see an output displaying the current players
+> > If you would like to leave after joining a quest. Before the quest is started, you may type `leave`.
 # The Default Quest
 > `Start Quest` will start a default quest with the current party members.
 # Loading a Quest file
