@@ -45,7 +45,6 @@
 > > > Creates a new item of the key variety with the provided name.
 > > ## `create doorway <doorwayName>`
 > > > Creates a new doorway with the provided name.
-> > * 
 > # Modifiers
 > A Modifier is a QL command that modifies a previously created element. Rooms, items, and doorways all have specific properties that may be set through these modifiers. Please note that a QL element MUST be created before a modification is attempted.
 > > ## Room Modifiers
