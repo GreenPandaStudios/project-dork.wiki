@@ -7,7 +7,7 @@
 > `Start Quest` will start a default quest with the current party members.
 # Loading a Quest file
 > `Start Quest` with a .quest file attachment causes the dork master to compile the attached quest. If there are any errors in your quest code, the error will be displayed. If the code is written correctly, the quest will begin with the current party members.
-> > More about .quest files in [Writing Your Own Quests] (https://github.com/GreenPandaStudios/project-dork/wiki/Writing Your Own Quests)
+> > More about .quest files in [Writing Your Own Quests] (https://github.com/GreenPandaStudios/project-dork/wiki/writing-your-own-quests)
 
 ## A List of Gameplay commands
 # Once a quest has begun, the following commands are used to interact with the world:
