@@ -1,4 +1,5 @@
 ## A List of Gameplay commands
+> * [Inspect](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#inspect)
 > * [Take Item](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#take-item)
 > * [Move](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#move)
 > * [Drop](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#drop)
@@ -8,6 +9,15 @@
 > * [Check Player Status](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#check-player-status)
 > * [Get Help Message](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#get-help-message)
 > * [Give Item](https://github.com/GreenPandaStudios/project-dork/wiki/How-To-Play#give-item)
+### Inspect
+> Use: `inspect`, `inspect <itemName>`
+>
+> Purpose: Display of a description of your surroundings, or a specific item in your inventory or the current room.
+> 
+> Example `inspect`, `inspect sword`
+>
+> Alternatives: `look`, `examine`, `study`, `peek`
+> 
 ### Take Item
 > Use: `take <itemName>`
 >
@@ -18,6 +28,13 @@
 > Alternatives: `collect`, `store`, `steal`, `grab`
 >
 ### Drop Item
+> Use: `drop <itemName>`
+>
+> Purpose: Takes an item from your inventory and places it in the current room.
+>
+> Example: `take sword`
+>
+> Alternatives: `throw`, `remove`, `leave`
 >
 ### Move
 > Use: `go <direction>`
@@ -29,8 +46,22 @@
 > Alternatives: `move`, `walk`, `run`, `travel`
 >
 ### End Turn
+> Use: `end`
+>
+> Purpose: Ends your turn.
+>
+> Example: `end`
+>
+> Alternatives: `done`, `next`, `finish`, `end my turn`, `end my move`
 >
 ### Use Item
+> Use: `use <itemName>`
+>
+> Purpose: Uses an item currently in your inventory, if possible.
+>
+> Example: `use health potion`
+>
+> Alternatives: `activate`
 >
 ### Check Inventory
 >
