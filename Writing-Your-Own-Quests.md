@@ -3,8 +3,21 @@
 ## Maps
 > Maps are the most important concept to grasp before writing a quest in Project Dork. You may think of a Map as a container. Inside this container, we place boxes called Rooms, and inside these boxes, we place Items that we can use to interact with. We then connect these rooms with gates that may be locked and unlocked with various items. These gates are known as Doorways. Remember the three elements of a Project Dork quest: [Rooms](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#rooms), [Items](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#items), and [Doorways](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#doorways).
 > ### Rooms
+> > Room are
 > ### Items
+> > Items are the objects that can be placed in rooms and within a player's inventory. All items contain the following properties
+> > * Weight
+> > > How much the item weighs. This may impact a player's ability to place the item in their inventory.
+> > * Value
+> > > How much the item is worth.
+> > * Name
+> > > The name of the item. This is how the item will appear in code and gameplay when referenced. This name may also impact the images and/or audio the dork master selects when referring to this item, so be specific in your naming.
+> > * Description
+> > > This is what is displayed when a player chooses to inspect this item.
+> > * Scenery
+> > > This is a Boolean value that captures weather or not an item is part of the scenery or not. If this is true, the item will not be appear in the list of items within the room when inspecting a room, and players will not be able to move the item or place it in their inventory. A scenery object is used as a container to add more descriptions to scenes. For example, we may create a scenery item "Scent" to store a description of the room's aroma. Another example could be declaring a scenery item of "Graffiti" to provide a description of some graffiti in our room "Dark Alley".
 > ### Doorways
+> > Doorways are the gates that collect rooms.
 
 ## Turn Manager
 
@@ -33,3 +46,5 @@
 > > ## Health Item Modifiers
 > > ## Key Modifiers
 > > ## Doorway Modifiers
+
+# A Walkthrough
