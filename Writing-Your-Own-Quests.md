@@ -17,8 +17,16 @@
 > > * Scenery
 > > > This is a Boolean value that captures weather or not an item is part of the scenery or not. If this is true, the item will not be appear in the list of items within the room when inspecting a room, and players will not be able to move the item or place it in their inventory. A scenery object is used as a container to add more descriptions to scenes. For example, we may create a scenery item "Scent" to store a description of the room's aroma. Another example could be declaring a scenery item of "Graffiti" to provide a description of some graffiti in our room "Dark Alley".
 > ### Doorways
-> > Doorways are the gates that collect rooms.
-
+> > Doorways are the gates that connect rooms. Doorways are one-way in nature, meaning a doorway going from "Room 1" to "Room 2" can move a player from "Room 1" to "Room 2". However, once in "Room 2", we must specify another doorway to move players from "Room 2" to "Room 1". It is left to the writer of a quest file to create this geometry in any way they see fit.
+> > Doorways have the following properties
+> > * Locked
+> > > A Boolean value specifying if this doorway is locked or unlocked. A locked cannot be used by a player, and must be unlocked via the doorway's key before it may be used.
+> > * Key
+> > > An keyItem that may be used to unlock this doorway once in the same room.
+> > * Locked Description
+> > > The description that is displayed to the player when this doorway is inspected and locked.
+> > * Unlocked Description
+> > > The description that is displayed to the player when this doorway is inspected and not locked.
 ## Turn Manager
 
 # The Quester Language
