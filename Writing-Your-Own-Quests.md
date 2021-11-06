@@ -13,14 +13,23 @@
 >
 > All QL commands may be classified into two categories: Creators and Modifiers.
 > # Creators
+> A Creator is a QL command that creates one of the key map elements: a room, item, or doorway. These elements must be created before being modified by modifiers. Attempting to modify an element that does not yet exist will result in a compilation error from the dork master.
 > > * `create room <roomName>`
+> > > Creates a new room with the provided name.
 > > * `create item <itemName>`
+> > > Creates a standard item with the provided name.
 > > * `create healthItem <itemName>`
+> > > Creates a new item of the healthItem variety with the provided name.
 > > * `create key <keyName>`
+> > > Creates a new item of the key variety with the provided name.
 > > * `create doorway <doorwayName>`
+> > > Creates a new doorway with the provided name.
 > > * 
 > # Modifiers
+> A Modifier is a QL command that modifies a previously created element. Rooms, items, and doorways all have specific properties that may be set through these modifiers. Please note that a QL element MUST be created before a modification is attempted.
 > > ## Room Modifiers
 > > ## Item Modifiers
+> > > Item modifiers pertain to all items, including Health Items and Keys.
 > > ## Health Item Modifiers
+> > ## Key Modifiers
 > > ## Doorway Modifiers
