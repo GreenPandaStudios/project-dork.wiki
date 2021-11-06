@@ -49,7 +49,11 @@
 > A Modifier is a QL command that modifies a previously created element. Rooms, items, and doorways all have specific properties that may be set through these modifiers. Please note that a QL element MUST be created before a modification is attempted.
 > > ## Room Modifiers
 > > ## Item Modifiers
-> > > Item modifiers pertain to all items, including Health Items and Keys.
+> > > Item modifiers pertain to all items, including Health Items and Keys. They can be referenced as `item` or by their more specific type.
+> > > * `set <itemName> scenery to <boolean>`
+> > > * `set item <itemName> description to "<itemDescription>"`
+> > > * `set item <itemName> weight to <0.0>`
+> > > * `set item <itemName> value to <0.0>`
 > > ## Health Item Modifiers
 > > ## Key Modifiers
 > > ## Doorway Modifiers
