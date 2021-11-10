@@ -51,11 +51,30 @@
 > > ## Item Modifiers
 > > > Item modifiers pertain to all items, including Health Items and Keys. They can be referenced as `item` or by their more specific type.
 > > > * `set <itemName> scenery to <boolean>`
+> > > > Sets the scenery flag of the item with the provided name.
 > > > * `set item <itemName> description to "<itemDescription>"`
+> > > > Sets the description of the item with the provided name.
 > > > * `set item <itemName> weight to <0.0>`
+> > > > Sets the weight of the item with the provided name.
 > > > * `set item <itemName> value to <0.0>`
+> > > > Sets the value of the item with the provided name.
+> > ## Usable Item Modifier
+> > > * `set item <itemName> uses to <0>
+> > > > Sets the number of uses for this item before it is destroyed.
 > > ## Health Item Modifiers
+> > > Health item modifiers pertain to all health items. In addition, any item modifier, and any usable item modifier may also be used in a health item.
+> > > *`set healthItem <itemName> health to <0.0>
+> > > > Sets the value of the health granted/cost to a player who uses this health item.
 > > ## Key Modifiers
+> > > Key Item modifier pertain to all key items. In addition, any item modifier, and any usable item modifier may be used on a key.
 > > ## Doorway Modifiers
+> > > * `set <doorwayName> locked to <boolean>`
+> > > > Sets the locked flag of this doorway.
+> > > * `set <doorwayName> locked description to "<description>"`
+> > > > Sets the description of this doorway when it is locked.
+> > > * `set <doorwayName> unlocked description to "<description>"
+> > > > Sets the description of this doorway when it is unlocked.
+> > > * `set <doorwayName> key to <keyName>`
+> > > > Sets the key for this doorway.
 
 # A Walkthrough
