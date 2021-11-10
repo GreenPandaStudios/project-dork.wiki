@@ -104,7 +104,7 @@
 > > > > Example: `set castle entrance key to The King's Letter`
 
 # An Example
-
+## [Notepad++ Quester Plugin](https://github.com/GreenPandaStudios/project-dork/blob/main/src/main/resources/QuesterLanguage.xml)
 	create room scary forest
 	set room scary forest description to {
 	"An old forest adjacent to your village. It is full
