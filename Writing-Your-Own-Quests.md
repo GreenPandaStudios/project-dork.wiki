@@ -3,7 +3,7 @@
 ## Maps
 > Maps are the most important concept to grasp before writing a quest in Project Dork. You may think of a Map as a container. Inside this container, we place boxes called Rooms, and inside these boxes, we place Items that we can use to interact with. We then connect these rooms with gates that may be locked and unlocked with various items. These gates are known as Doorways. Remember the three elements of a Project Dork quest: [Rooms](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#rooms), [Items](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#items), and [Doorways](https://github.com/GreenPandaStudios/project-dork/wiki/Writing-Your-Own-Quests#doorways).
 > ### Rooms
-> > Room are
+> > Room are the containers that hold objects and are connected by doorways. They are the skeleton of a map.
 > ### Items
 > > Items are the objects that can be placed in rooms and within a player's inventory. All items contain the following properties
 > > * Weight
