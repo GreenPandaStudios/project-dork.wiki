@@ -67,7 +67,7 @@
 > > > > Example: `set old tree scenery to true`
 > > > * `set item <itemName> description to "<itemDescription>"`
 > > > > Sets the description of the item with the provided name.
-> > > > Example: `set item old tree description to "An timeworn old birch tree."`
+> > > > Example: `set item old tree description to "A timeworn birch tree."`
 > > > * `set item <itemName> weight to <0.0>`
 > > > > Sets the weight of the item with the provided name.
 > > > > Example: `set item heavy sword weight to 50.0`
