@@ -48,33 +48,55 @@
 > # Modifiers
 > A Modifier is a QL command that modifies a previously created element. Rooms, items, and doorways all have specific properties that may be set through these modifiers. Please note that a QL element MUST be created before a modification is attempted.
 > > ## Room Modifiers
+> > > * `set start room to <roomName>`
+> > > > Sets the room of the map in which all players begin.
+> > > > Example: `set start room to room1`
+> > > * `set end room to <roomName>`
+> > > > Sets the room of the map in which all players must reach to win.
+> > > > Example: `set end room to room2`
+> > > * `set <fromRoom> direction <direction> to <toRoom> via <doorwayName>q
+> > > > This connects a doorway from the "fromRoom" to the "toRoom" in the direction specified.
+> > > > Example: `set Room1 north to room2 via north passage`
+> > > * `add <itemName> to <roomName>`
+> > > > Adds the specified item to the room specified.
+> > > > Example: `add sword to dungeon`
 > > ## Item Modifiers
 > > > Item modifiers pertain to all items, including Health Items and Keys. They can be referenced as `item` or by their more specific type.
 > > > * `set <itemName> scenery to <boolean>`
 > > > > Sets the scenery flag of the item with the provided name.
+> > > > Example: `set old tree scenery to true`
 > > > * `set item <itemName> description to "<itemDescription>"`
 > > > > Sets the description of the item with the provided name.
+> > > > Example: `set item old tree description to "An timeworn old birch tree."`
 > > > * `set item <itemName> weight to <0.0>`
 > > > > Sets the weight of the item with the provided name.
+> > > > Example: `set item heavy sword weight to 50.0`
 > > > * `set item <itemName> value to <0.0>`
 > > > > Sets the value of the item with the provided name.
+> > > > Example: `set item gold coin value to 1.0`
 > > ## Usable Item Modifier
-> > > * `set item <itemName> uses to <0>
+> > > * `set item <itemName> uses to <0>`
 > > > > Sets the number of uses for this item before it is destroyed.
+> > > > Example: `set item health potion uses to 10`
 > > ## Health Item Modifiers
 > > > Health item modifiers pertain to all health items. In addition, any item modifier, and any usable item modifier may also be used in a health item.
 > > > *`set healthItem <itemName> health to <0.0>
 > > > > Sets the value of the health granted/cost to a player who uses this health item.
+> > > > Example: `set healthItem health potion health to 10.0`
 > > ## Key Modifiers
 > > > Key Item modifier pertain to all key items. In addition, any item modifier, and any usable item modifier may be used on a key.
 > > ## Doorway Modifiers
 > > > * `set <doorwayName> locked to <boolean>`
 > > > > Sets the locked flag of this doorway.
+> > > > Example: `set castle entrance locked to true`
 > > > * `set <doorwayName> locked description to "<description>"`
 > > > > Sets the description of this doorway when it is locked.
+> > > > Example: `set castle entrance locked description to "A castle guard blocks the way in"`
 > > > * `set <doorwayName> unlocked description to "<description>"
 > > > > Sets the description of this doorway when it is unlocked.
+> > > > Example: `set castle entrance unlocked description to "No castle guard currently blocks the door"`
 > > > * `set <doorwayName> key to <keyName>`
 > > > > Sets the key for this doorway.
+> > > > Example: `set castle entrance key to The King's Letter`
 
 # A Walkthrough
