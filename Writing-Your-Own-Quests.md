@@ -54,9 +54,9 @@
 > > > * `set end room to <roomName>`
 > > > > Sets the room of the map in which all players must reach to win.
 > > > > Example: `set end room to room2`
-> > > * `set <fromRoom> direction <direction> to <toRoom> via <doorwayName>q
+> > > * `set <fromRoom> direction <direction> to <toRoom> via <doorwayName>`
 > > > > This connects a doorway from the "fromRoom" to the "toRoom" in the direction specified.
-> > > > Example: `set Room1 north to room2 via north passage`
+> > > > Example: `set Room1 direction north to room2 via north passage`
 > > > * `add <itemName> to <roomName>`
 > > > > Adds the specified item to the room specified.
 > > > > Example: `add sword to dungeon`
