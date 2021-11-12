@@ -125,6 +125,7 @@
 > If the Bot is displaying images that don't match the theme of your quest, you can further alter the images the Bot pulls by providing meta tags related to your theme. For example, if I designed a quest that takes place in a dungeon, I may provide the tag `#dungeon` anywhere in the quest file.
 # An Example
 ## [Notepad++ Quester Plugin](https://github.com/GreenPandaStudios/project-dork/blob/main/src/main/resources/QuesterLanguage.xml)
+
 	#forest
         #medieval
         #country
