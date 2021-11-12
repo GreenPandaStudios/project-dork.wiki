@@ -127,9 +127,9 @@
 ## [Notepad++ Quester Plugin](https://github.com/GreenPandaStudios/project-dork/blob/main/src/main/resources/QuesterLanguage.xml)
 
 	#forest
-        #medieval
-        #country
-        create room scary forest
+    #medieval
+    #country
+    create room scary forest
 	set room scary forest description to {
 	"An old forest adjacent to your village. It is full
 	of many old and tall trees. There are so many that it
