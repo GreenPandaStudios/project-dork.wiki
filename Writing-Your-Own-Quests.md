@@ -117,13 +117,7 @@
     item
     sword}
 
-> as `create item sword`. And
-
-    create{
-      item
-       sword}
-
-> as `create   item    sword`, both of which are perfectly valid. This is important to remember, however, when providing descriptions.
+> as `create item sword`. This is important to remember when providing descriptions to avoid unwanted spaces.
 >
 >
 > If you need to insert comments into your quest, you may do so using the `//` or `/*     */` notation. The first is for a single-line comment, and the other is for multi-line commenting. Comments may **NOT** appear between `{}`. 
