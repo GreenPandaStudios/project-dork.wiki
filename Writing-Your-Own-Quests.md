@@ -105,7 +105,7 @@
 # A Few Helpful Notes
 > If you find yourself needing more space on line, you may use `{}` to "merge" lines. Let me give you an example. Say, I would like to create a new sword for my players. That is `create item sword`. Now, I want to provide a very elaborate description of the sword. Instead of needing to place that on one line, we may use the `{}` notation:
 
-    **set ****item **sword **description ****to **{
+    set item sword description to{
     "A wonderfully crafted sword by an expert blacksmith.
     It is perfectly balanced where the blade meets the hilt. Peering closer
     passed the ornately decorated hilt, you notice a small inscription. It reads
