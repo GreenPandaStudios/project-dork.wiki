@@ -111,8 +111,22 @@
     passed the ornately decorated hilt, you notice a small inscription. It reads
     "John""}
 
-> The above example is a valid QL Modifier.
-> If you need to insert comments into your quest, you may do so using the `//` or `/*     */` notation. The first is for a single-line comment, and the other is for multi-line commenting.
+> The above example is a valid QL Modifier. Note that every new-line will insert a space into the command. So, the Dork Master will read
+
+    create{
+    item
+    sword}
+
+> as `create item sword`. And
+
+    create{
+      item
+       sword}
+
+> as `create   item    sword`, both of which are perfectly valid. This is important to remember, however, when providing descriptions.
+>
+>
+> If you need to insert comments into your quest, you may do so using the `//` or `/*     */` notation. The first is for a single-line comment, and the other is for multi-line commenting. Comments may **NOT** appear between `{}`. 
 # An Example
 ## [Notepad++ Quester Plugin](https://github.com/GreenPandaStudios/project-dork/blob/main/src/main/resources/QuesterLanguage.xml)
 	create room scary forest
