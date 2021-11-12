@@ -103,6 +103,7 @@
 > > > > Sets the key for this doorway.
 > > > > Example: `set castle entrance key to The King's Letter`
 # A Few Helpful Notes
+## Merge Lines
 > If you find yourself needing more space on line, you may use `{}` to "merge" lines. Let me give you an example. Say, I would like to create a new sword for my players. That is `create item sword`. Now, I want to provide a very elaborate description of the sword. Instead of needing to place that on one line, we may use the `{}` notation:
 
     set item sword description to{
@@ -118,12 +119,16 @@
     sword}
 
 > as `create item sword`. This is important to remember when providing descriptions to avoid unwanted spaces.
->
->
+## Comments
 > If you need to insert comments into your quest, you may do so using the `//` or `/*     */` notation. The first is for a single-line comment, and the other is for multi-line commenting. Comments may **NOT** appear between `{}`. 
+##Meta-tags
+> If the Bot is displaying images that don't match the theme of your quest, you can further alter the images the Bot pulls by providing meta tags related to your theme. For example, if I designed a quest that takes place in a dungeon, I may provide the tag `#dungeon` anywhere in the quest file.
 # An Example
 ## [Notepad++ Quester Plugin](https://github.com/GreenPandaStudios/project-dork/blob/main/src/main/resources/QuesterLanguage.xml)
-	create room scary forest
+	#forest
+        #medieval
+        #country
+        create room scary forest
 	set room scary forest description to {
 	"An old forest adjacent to your village. It is full
 	of many old and tall trees. There are so many that it
