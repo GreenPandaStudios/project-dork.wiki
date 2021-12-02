@@ -94,16 +94,16 @@
 > > > > Sets the value of the health granted/cost to a player who uses this health item.
 > > ## Trap Modifiers
 > > > Trap modifiers pertain to all traps. In addition, any item modifier, and any usable item modifier may also be used in a trap.
-> > > *`set trap <trapName> chance to <0.0>`
+> > > * `set trap <trapName> chance to <0.0>`
 > > > > Sets the value of the traps chance of deploying to the provided percent as a double.
 > > > > Example: `set trap poison darts chance to 10.0`
-> > > *`set trap <trapName> damage to <0.0>`
+> > > * `set trap <trapName> damage to <0.0>`
 > > > > Sets the value of the traps damage when deploying to the provided double.
 > > > > Example: `set trap poison darts damage to 100.0`
-> > > *`set trap <trapName> message to "<Message>"`
+> > > * `set trap <trapName> message to "<Message>"`
 > > > > Sets the value of the traps message when deployed to <Message>
 > > > > Example: `set trap poison darts message to "Poison darts shoot from the wall"`
-> > > *`add item <itemName> to disarm <trap>`
+> > > * `add item <itemName> to disarm <trap>`
 > > > > Adds the item with `itemName` to the list of items that can disarm `trap`.
 > > > > Example: `add item honey to disarm bear`
 > > ## Key Modifiers
