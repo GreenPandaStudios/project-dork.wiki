@@ -31,6 +31,8 @@
 > > > The description that is displayed to the player when this doorway is inspected and locked.
 > > * Unlocked Description
 > > > The description that is displayed to the player when this doorway is inspected and not locked.
+## Characters
+## Characters consist of things that may take turns. There are players, enemies, and merchants. Enemies and Merchants are special characters called NPC's.
 ## Turn Manager
 
 # The Quester Language
@@ -47,8 +49,12 @@
 > > > Creates a new item of the healthItem variety with the provided name.
 > > ## `create key <keyName>`
 > > > Creates a new item of the key variety with the provided name.
+> > ## `create trap <trapName>`
+> > > Creates a new item of the trap variety with the provided name.
 > > ## `create doorway <doorwayName>`
 > > > Creates a new doorway with the provided name.
+> > ## `create merchant <merchantName>`
+> > > Creates a new merchant with the provided name.
 > # Modifiers
 > A Modifier is a QL command that modifies a previously created element. Rooms, items, and doorways all have specific properties that may be set through these modifiers. Please note that a QL element MUST be created before a modification is attempted.
 > > ## Room Modifiers
@@ -86,7 +92,20 @@
 > > > Health item modifiers pertain to all health items. In addition, any item modifier, and any usable item modifier may also be used in a health item.
 > > > *`set healthItem <itemName> health to <0.0>
 > > > > Sets the value of the health granted/cost to a player who uses this health item.
-> > > > Example: `set healthItem health potion health to 10.0`
+> > ## Trap Modifiers
+> > > Trap modifiers pertain to all traps. In addition, any item modifier, and any usable item modifier may also be used in a trap.
+> > > *`set trap <trapName> chance to <0.0>
+> > > > Sets the value of the traps chance of deploying to the provided percent as a double.
+> > > > Example: `set trap poison darts chance to 10.0`
+> > > *`set trap <trapName> damage to <0.0>
+> > > > Sets the value of the traps damage when deploying to the provided double.
+> > > > Example: `set trap poison darts damage to 100.0`
+> > > *`set trap <trapName> message to "<Message>"
+> > > > Sets the value of the traps message when deployed to <Message>
+> > > > Example: `set trap poison darts message to "Poison darts shoot from the wall"`
+> > > *`add item <itemName> to disarm <trap>`
+> > > > Adds the item with `itemName` to the list of items that can disarm `trap`.
+> > > > Example: `add item honey to disarm bear`
 > > ## Key Modifiers
 > > > Key Item modifier pertain to all key items. In addition, any item modifier, and any usable item modifier may be used on a key.
 > > ## Doorway Modifiers
@@ -102,6 +121,21 @@
 > > > * `set <doorwayName> key to <keyName>`
 > > > > Sets the key for this doorway.
 > > > > Example: `set castle entrance key to The King's Letter`
+> > > * `set <doorwayName> trap to <trap>`
+> > > > Adds the provided trap to this doorway. The trap will be triggered when the doorway is used.
+> > > > Example: `set dark hallway trap to poison darts`
+> > ## Character Modifiers
+> > > * `add character <characterName> to room <roomName>`
+> > > > Places the character with the given name in the room with the given name.
+> > > > Example: `add character butcher to room Market`
+> > > * `set character <characterName> gold to <0.0>`
+> > > > Sets the gold a character has to the provided double
+> > > > Example: `set character butcher gold to 100.0`
+> > > * `give item <itemName> to character <characterName>`
+> > > > Places the provided item into the character's inventory.
+> > > > Example: `give item butcher's knife to character butcher`
+> > ## Merchant Modifiers
+> > > Merchants have all the functionality of characters, in addition to the following:
 # A Few Helpful Notes
 ## Merge Lines
 > If you find yourself needing more space on line, you may use `{}` to "merge" lines. Let me give you an example. Say, I would like to create a new sword for my players. That is `create item sword`. Now, I want to provide a very elaborate description of the sword. Instead of needing to place that on one line, we may use the `{}` notation:
